@@ -1,4 +1,4 @@
-![](https://github.com/diogoalexsmachado/www.sonar.pt/blob/gh-pages/wiki/sonar.png)
+![](header.png)
 # -- Aplicação orientada para serviço de logística
 
 ### Breve descrição:
@@ -11,21 +11,14 @@
 
 
 
-# --  Utilização
-
-Efetue o login na aplicação:
-
-![](https://github.com/diogoalexsmachado/www.sonar.pt/blob/gh-pages/wiki/prtscr1.png)
-
-Escolha o projeto no qual pretende trabalhar:
-
-![](https://github.com/diogoalexsmachado/www.sonar.pt/blob/gh-pages/wiki/prtscr2.png)
-
-Com isto, será redirecionado para a dashboard, onde no menu lateral poderá fazer a navegação para as nossas funcionalidades:
-
-![](https://github.com/diogoalexsmachado/www.sonar.pt/blob/gh-pages/wiki/prtscr3.png)
-
-## -- Adicionar Clientes
+## --  Requisitos:
+  - Clientes
+  - Distribuidores
+  - Prioridades
+  - Estados
+  - Tipos de Guias
+  - Destinatários
+  - Rotas
 
 
 
