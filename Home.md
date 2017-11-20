@@ -10,7 +10,7 @@
     - Declaração de incidências
 
 
-2. Veículos:
+2. [Veículos](Veículos):
    - Matrícula
    - Modelo
    - Ano
@@ -18,19 +18,19 @@
    - Gestão de volume máximo (m³)
 
 
-3. Distribuidores:
+3. [Distribuidores](Distribuidores):
    - Número de Identificação
    - Expiração de carta de condução (para aviso prévio)
    - Veículo preferido
 
 
-4. Relatórios/Estatísticas
+4. [Relatórios/Estatísticas](Relatórios-e-Estatísticas)
    - Relatórios diários, semanais e mensais da atividade de cada distribuidor
    - Dados estatísticos que permitem ter a perceção do andamento da sua empresa
    - Gráficos comparativos entre o trabalho efetuado em diferentes alturas
 
 
-5. Importação e Exportação de Ficheiros
+5. [Importação e Exportação de Ficheiros](Importação-e-Exportação-de-Ficheiros)
    - Possibilidade de importação de ficheiros Excel (.xls)
    - Possibilidade de exportação para ficheiros Excel (.xls)
    - Criação de templates de importação (definição de linhas e colunas onde se encontra a informação)
