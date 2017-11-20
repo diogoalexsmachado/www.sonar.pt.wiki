@@ -1,4 +1,4 @@
-![](wiki/sonar.png)
+![](https://github.com/diogoalexsmachado/www.sonar.pt/blob/gh-pages/wiki/sonar.png?raw=true)
 # -- Aplicação orientada para serviço de logística
 
 ### Breve descrição:
@@ -42,15 +42,15 @@
 
 Efetue o login na aplicação:
 
-![](wiki/prtscr1.png)
+![](https://github.com/diogoalexsmachado/www.sonar.pt/blob/gh-pages/wiki/wiki/prtscr1.png?raw=true)
 
 Escolha o projeto no qual pretende trabalhar:
 
-![](wiki/prtscr2.png)
+![](https://github.com/diogoalexsmachado/www.sonar.pt/blob/gh-pages/wiki/wiki/prtscr2.png?raw=true)
 
 Com isto, será redirecionado para a dashboard, onde no menu lateral poderá fazer a navegação para as nossas funcionalidades:
 
-![](wiki/prtscr3.png)
+![](https://github.com/diogoalexsmachado/www.sonar.pt/blob/gh-pages/wiki/wiki/prtscr3.png?raw=true)
 
 ## -- importação de Ficheiros
 
@@ -60,6 +60,6 @@ Defina o template seguindo estes passos:
 
 1. Navegue até às Definições Avançadas e selecione a opção Templates:
 
-![](wiki/prtscr4.png)
+![](https://github.com/diogoalexsmachado/www.sonar.pt/blob/gh-pages/wiki/wiki/prtscr4.png?raw=true)
 
 2.
