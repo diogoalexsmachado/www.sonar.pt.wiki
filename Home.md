@@ -1,4 +1,4 @@
-![](https://github.com/diogoalexsmachado/www.sonar.pt/blob/gh-pages/wiki/sonar.png)
+![](sonar.png)
 # -- Aplicação orientada para serviço de logística
 
 ### Breve descrição:
@@ -42,15 +42,15 @@
 
 Efetue o login na aplicação:
 
-![](https://github.com/diogoalexsmachado/www.sonar.pt/blob/gh-pages/wiki/prtscr1.png)
+![](prtscr1.png)
 
 Escolha o projeto no qual pretende trabalhar:
 
-![](https://github.com/diogoalexsmachado/www.sonar.pt/blob/gh-pages/wiki/prtscr2.png)
+![](prtscr2.png)
 
 Com isto, será redirecionado para a dashboard, onde no menu lateral poderá fazer a navegação para as nossas funcionalidades:
 
-![](https://github.com/diogoalexsmachado/www.sonar.pt/blob/gh-pages/wiki/prtscr3.png)
+![](prtscr3.png)
 
 ## -- Adicionar Clientes
 
@@ -65,33 +65,30 @@ Defina o template seguindo estes passos:
 
 1. Navegue até às Definições Avançadas e selecione a opção Templates:
 
-![](https://github.com/diogoalexsmachado/www.sonar.pt/blob/gh-pages/wiki/prtscr4.png)
+![](prtscr4.png)
 
 2. Deverá criar um novo template a partir do botão adicionar:
 
-![](https://github.com/diogoalexsmachado/www.sonar.pt/blob/gh-pages/wiki/prtscr5.png)
+![](prtscr5.png)
 
 3. Deverá agora associar toda a informação necessária ao template:
 
-![](https://github.com/diogoalexsmachado/www.sonar.pt/blob/gh-pages/wiki/prtscr6.png)
+![](prtscr6.png)
 
-4. Guarde as alterações. 
+4. Guarde as alterações.
 5. Navegue até à importação de ficheiros:
 
-![](https://github.com/diogoalexsmachado/www.sonar.pt/blob/gh-pages/wiki/prtscr7.png)
+![](prtscr7.png)
 
 6. Selecione o template (A) e o ficheiro (B)
 
-![](https://github.com/diogoalexsmachado/www.sonar.pt/blob/gh-pages/wiki/prtscr8.png)
+![](prtscr8.png)
 
 7. Caso o ficheiro seja válido e o template esteja correto será redirecionado para a página de verificação de ficheiro, onde deverá associar os nomes aos Destinatários ou criá-los selecionando a caixa Criar Destinatário.
 
-![](https://github.com/diogoalexsmachado/www.sonar.pt/blob/gh-pages/wiki/prtscr9.png)
+![](prtscr9.png)
 - A - Associar Destinatário caso ele exista
 - B - Criar novo Destinatário
-- C - Informação da guia que irá ser criada- 
+- C - Informação da guia que irá ser criada-
 
 8. A sua importação foi efetuada com sucesso!
-
-
-
