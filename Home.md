@@ -2,7 +2,7 @@
 # Aplicação orientada para serviço de logística
 
 ### Breve descrição:
-1. [Guias:](Guias):
+1. [Guias](Guias):
     - Informações do veículo
     - Informações do distribuidor
     - Destinatário
@@ -51,9 +51,6 @@ Escolha o projeto no qual pretende trabalhar:
 Com isto, será redirecionado para a dashboard, onde no menu lateral poderá fazer a navegação para as nossas funcionalidades:
 
 ![](prtscr3.png)
-
-## -- Adicionar Clientes
-
 
 
 ## -- importação de Ficheiros
