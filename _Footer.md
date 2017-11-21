@@ -1,0 +1,1 @@
+Todas as imagens são propriedade da SONAR. Copyright 2017 © SONAR
