@@ -23,7 +23,7 @@
   Defina o template seguindo estes passos:
 
   1. Navegue até às Definições Avançadas e selecione a opção Templates:
-  
+
   ![](prtscr4.png)
 
   2. Deverá criar um novo template a partir do botão adicionar:
@@ -48,6 +48,6 @@
   ![](prtscr9.png)
   - A - Associar Destinatário caso ele exista
   - B - Criar novo Destinatário
-  - C - Informação da guia que irá ser criada-
+  - C - Informação da guia que irá ser criada
 
   8. A sua importação foi efetuada com sucesso!

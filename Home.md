@@ -30,11 +30,14 @@
    - Gráficos comparativos entre o trabalho efetuado em diferentes alturas
 
 
-5. [Importação e Exportação de Ficheiros](Importação-e-Exportação-de-Ficheiros)
-   - Possibilidade de importação de ficheiros Excel (.xls)
-   - Possibilidade de exportação para ficheiros Excel (.xls)
-   - Criação de templates de importação (definição de linhas e colunas onde se encontra a informação)
+ 5. [Importação e Exportação de Ficheiros](Importação-e-Exportação-de-Ficheiros)
+    - Possibilidade de importação de ficheiros Excel (.xls)
+    - Possibilidade de exportação para ficheiros Excel (.xls)
+    - Criação de templates de importação (definição de linhas e colunas onde se encontra a informação)
 
+5. [Utilizadores](Utilizadores)
+   - Criação de Utilizadores
+   - Sistema de Permissões para Utilizadores
 
 
 
